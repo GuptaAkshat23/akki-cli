@@ -1,7 +1,17 @@
 {
   "name": "akki-cli",
   "version": "1.2.0",
-  "description": "My own stylish, animated terminal command",
+  "description": "An animated terminal dashboard: themed scenes, time-of-day sky, clickable sun bulb, live fullscreen mode and fastfetch integration",
+  "author": "Akshat Gupta <guptaakshat2309@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/GuptaAkshat23/akki-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GuptaAkshat23/akki-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GuptaAkshat23/akki-cli/issues"
+  },
   "bin": {
     "akki": "bin/akki.js"
   },
@@ -12,17 +22,22 @@
   "scripts": {
     "start": "node bin/akki.js",
     "static": "node bin/akki.js --static",
+    "live": "node bin/akki.js --live",
     "test": "node --test"
   },
   "keywords": [
     "cli",
     "terminal",
     "ascii",
+    "ascii-art",
     "neofetch",
-    "animation"
+    "fastfetch",
+    "animation",
+    "dashboard",
+    "anime",
+    "cyberpunk"
   ],
   "engines": {
     "node": ">=18"
-  },
-  "license": "MIT"
+  }
 }
