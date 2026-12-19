@@ -1,6 +1,6 @@
 {
   "name": "akki-cli",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "An animated terminal dashboard: themed scenes, time-of-day sky, clickable sun bulb, live fullscreen mode and fastfetch integration",
   "author": "Akshat Gupta <guptaakshat2309@gmail.com>",
   "license": "MIT",
