@@ -1,5 +1,10 @@
 # akki-cli
 
+```sh
+npm i -g akki-cli   # install the `akki` command
+npx akki-cli        # or just try it once
+```
+
 My own animated terminal command. Running `akki` plays this sequence:
 
 1. **Logo**: a scanning "write head" reveals the gradient logo, then a light band sweeps across it.
